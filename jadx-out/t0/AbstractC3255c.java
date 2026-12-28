@@ -1,0 +1,9 @@
+package t0;
+
+/* renamed from: t0.c, reason: case insensitive filesystem */
+/* loaded from: /home/user/ff_apk/classes.dex */
+public abstract class AbstractC3255c {
+
+    /* renamed from: a, reason: collision with root package name */
+    public static int f30775a = 2131296843;
+}

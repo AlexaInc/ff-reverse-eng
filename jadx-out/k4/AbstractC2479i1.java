@@ -1,0 +1,6 @@
+package k4;
+
+/* renamed from: k4.i1, reason: case insensitive filesystem */
+/* loaded from: /home/user/ff_apk/classes.dex */
+public abstract class AbstractC2479i1 {
+}

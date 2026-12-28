@@ -1,0 +1,5 @@
+package com.google.crypto.tink.shaded.protobuf;
+
+/* loaded from: /home/user/ff_apk/classes3.dex */
+interface Y {
+}

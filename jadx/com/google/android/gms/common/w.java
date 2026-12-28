@@ -1,0 +1,19 @@
+package com.google.android.gms.common;
+
+/* loaded from: /home/user/ff_latest_extract/base/classes.dex */
+public abstract class w {
+    static int a(int i5) {
+        int[] iArr = {1, 2, 3};
+        for (int i6 = 0; i6 < 3; i6++) {
+            int i7 = iArr[i6];
+            int i8 = i7 - 1;
+            if (i7 == 0) {
+                throw null;
+            }
+            if (i8 == i5) {
+                return i7;
+            }
+        }
+        return 1;
+    }
+}

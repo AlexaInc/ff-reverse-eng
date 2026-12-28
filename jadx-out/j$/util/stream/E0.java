@@ -1,0 +1,29 @@
+package j$.util.stream;
+
+/* loaded from: /home/user/ff_apk/classes2.dex */
+public abstract /* synthetic */ class E0 {
+
+    /* renamed from: a, reason: collision with root package name */
+    public static final /* synthetic */ int[] f25508a;
+
+    static {
+        int[] iArr = new int[j$.util.stream.V2.values().length];
+        f25508a = iArr;
+        try {
+            iArr[j$.util.stream.V2.REFERENCE.ordinal()] = 1;
+        } catch (java.lang.NoSuchFieldError unused) {
+        }
+        try {
+            f25508a[j$.util.stream.V2.INT_VALUE.ordinal()] = 2;
+        } catch (java.lang.NoSuchFieldError unused2) {
+        }
+        try {
+            f25508a[j$.util.stream.V2.LONG_VALUE.ordinal()] = 3;
+        } catch (java.lang.NoSuchFieldError unused3) {
+        }
+        try {
+            f25508a[j$.util.stream.V2.DOUBLE_VALUE.ordinal()] = 4;
+        } catch (java.lang.NoSuchFieldError unused4) {
+        }
+    }
+}

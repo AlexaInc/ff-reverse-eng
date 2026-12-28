@@ -1,0 +1,10 @@
+{"event": "connect"}
+{"event": "link_up"}
+{"event": "auth_granted"}
+{"event": "queue_enter"}
+{"event": "match_found"}
+{"event": "reconnect"}
+{"event": "queue_enter"}
+{"event": "match_found"}
+{"event": "match_end"}
+{"event": "logout"}

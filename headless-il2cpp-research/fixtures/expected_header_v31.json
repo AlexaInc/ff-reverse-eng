@@ -1,0 +1,134 @@
+{
+  "source": "first 512 bytes of preserved global-metadata.dat (v31)",
+  "magic": 4205910959,
+  "magic_hex": "0xFAB11BAF",
+  "version": 31,
+  "header_end": 256,
+  "sections": {
+    "stringLiteral": [
+      256,
+      408072
+    ],
+    "stringLiteralData": [
+      408328,
+      1594036
+    ],
+    "string": [
+      2002364,
+      16048368
+    ],
+    "events": [
+      18050732,
+      5016
+    ],
+    "properties": [
+      18055748,
+      518380
+    ],
+    "methods": [
+      18574128,
+      13453160
+    ],
+    "parameterDefaultValues": [
+      32027288,
+      155088
+    ],
+    "fieldDefaultValues": [
+      32182376,
+      2707392
+    ],
+    "fieldAndParameterDefaultValueData": [
+      34889772,
+      3458612
+    ],
+    "fieldMarshaledSizes": [
+      38348384,
+      278412
+    ],
+    "parameters": [
+      38626796,
+      3342492
+    ],
+    "fields": [
+      41969288,
+      5707692
+    ],
+    "genericParameters": [
+      47676980,
+      32256
+    ],
+    "genericParameterConstraints": [
+      47709236,
+      2704
+    ],
+    "genericContainers": [
+      47711940,
+      27104
+    ],
+    "nestedTypes": [
+      47739044,
+      48124
+    ],
+    "interfaces": [
+      47787168,
+      34296
+    ],
+    "vtableMethods": [
+      47821464,
+      3038948
+    ],
+    "interfaceOffsets": [
+      50860412,
+      311432
+    ],
+    "typeDefinitions": [
+      51171844,
+      3839176
+    ],
+    "images": [
+      55011020,
+      2240
+    ],
+    "assemblies": [
+      55013260,
+      3584
+    ],
+    "fieldRefs": [
+      55016844,
+      8536
+    ],
+    "referencedAssemblies": [
+      55025380,
+      1256
+    ],
+    "attributeData": [
+      55026636,
+      1198164
+    ],
+    "attributeDataRange": [
+      56224800,
+      679176
+    ],
+    "unresolvedVirtualCallParameterTypes": [
+      56903976,
+      35372
+    ],
+    "unresolvedVirtualCallParameterRanges": [
+      56939348,
+      22432
+    ],
+    "windowsRuntimeTypeNames": [
+      56961780,
+      0
+    ],
+    "windowsRuntimeStrings": [
+      56961780,
+      0
+    ],
+    "exportedTypeDefinitions": [
+      56961780,
+      8772
+    ]
+  },
+  "notes": "All values measured from the preserved artifact via hlre.metadata.parse_header (no assumed values). Full-file string count asserted live with a lower bound, not pinned."
+}

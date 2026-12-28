@@ -1,0 +1,10 @@
+{
+  "description": "Synthetic frame batch for codec round-trip tests. Payloads are arbitrary patterns; cmd/flags values exercise boundaries. NOT derived from any captured traffic.",
+  "frames": [
+    {"cmd": 1, "flags": 0, "payload_hex": ""},
+    {"cmd": 258, "flags": 0, "payload_hex": "deadbeef"},
+    {"cmd": 4096, "flags": 1, "payload_json": {"event_type": "fixture.ping", "n": 1, "note": "synthetic"}},
+    {"cmd": 65535, "flags": 65535, "payload_hex": "00ff10"},
+    {"cmd": 100, "flags": 2, "payload_hex": "00010203040506070809"}
+  ]
+}

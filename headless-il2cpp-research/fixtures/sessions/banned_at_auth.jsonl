@@ -1,0 +1,3 @@
+{"event": "connect"}
+{"event": "link_up"}
+{"event": "auth_denied", "verdict": "banned"}

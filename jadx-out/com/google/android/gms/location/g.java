@@ -1,0 +1,35 @@
+package com.google.android.gms.location;
+
+/* loaded from: /home/user/ff_apk/classes.dex */
+public final class g implements android.os.Parcelable.Creator {
+    @Override // android.os.Parcelable.Creator
+    public final /* bridge */ /* synthetic */ java.lang.Object createFromParcel(android.os.Parcel parcel) {
+        int M9 = A3.a.M(parcel);
+        long j9 = -1;
+        long j10 = -1;
+        int i9 = 1;
+        int i10 = 1;
+        while (parcel.dataPosition() < M9) {
+            int D9 = A3.a.D(parcel);
+            int w9 = A3.a.w(D9);
+            if (w9 == 1) {
+                i9 = A3.a.F(parcel, D9);
+            } else if (w9 == 2) {
+                i10 = A3.a.F(parcel, D9);
+            } else if (w9 == 3) {
+                j9 = A3.a.H(parcel, D9);
+            } else if (w9 != 4) {
+                A3.a.L(parcel, D9);
+            } else {
+                j10 = A3.a.H(parcel, D9);
+            }
+        }
+        A3.a.v(parcel, M9);
+        return new com.google.android.gms.location.zzbo(i9, i10, j9, j10);
+    }
+
+    @Override // android.os.Parcelable.Creator
+    public final /* bridge */ /* synthetic */ java.lang.Object[] newArray(int i9) {
+        return new com.google.android.gms.location.zzbo[i9];
+    }
+}

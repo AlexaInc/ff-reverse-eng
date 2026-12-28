@@ -1,0 +1,15 @@
+package j4;
+
+import java.util.Iterator;
+
+/* renamed from: j4.s, reason: case insensitive filesystem */
+/* loaded from: /home/user/ff_latest_extract/base/classes.dex */
+public abstract class AbstractC1666s implements Iterator {
+    protected AbstractC1666s() {
+    }
+
+    @Override // java.util.Iterator
+    public final void remove() {
+        throw new UnsupportedOperationException();
+    }
+}

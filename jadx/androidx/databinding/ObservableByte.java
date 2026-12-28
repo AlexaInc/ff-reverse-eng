@@ -1,0 +1,45 @@
+package androidx.databinding;
+
+import android.os.Parcel;
+import android.os.Parcelable;
+import java.io.Serializable;
+
+/* loaded from: /home/user/ff_latest_extract/base/classes.dex */
+public class ObservableByte extends b implements Parcelable, Serializable {
+    public static final Parcelable.Creator<ObservableByte> CREATOR = new a();
+    static final long serialVersionUID = 1;
+
+    /* renamed from: b, reason: collision with root package name */
+    private byte f6359b;
+
+    class a implements Parcelable.Creator {
+        a() {
+        }
+
+        @Override // android.os.Parcelable.Creator
+        /* renamed from: a, reason: merged with bridge method [inline-methods] */
+        public ObservableByte createFromParcel(Parcel parcel) {
+            return new ObservableByte(parcel.readByte());
+        }
+
+        @Override // android.os.Parcelable.Creator
+        /* renamed from: b, reason: merged with bridge method [inline-methods] */
+        public ObservableByte[] newArray(int i5) {
+            return new ObservableByte[i5];
+        }
+    }
+
+    public ObservableByte(byte b5) {
+        this.f6359b = b5;
+    }
+
+    @Override // android.os.Parcelable
+    public int describeContents() {
+        return 0;
+    }
+
+    @Override // android.os.Parcelable
+    public void writeToParcel(Parcel parcel, int i5) {
+        parcel.writeByte(this.f6359b);
+    }
+}

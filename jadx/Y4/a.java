@@ -1,0 +1,8 @@
+package Y4;
+
+/* loaded from: /home/user/ff_latest_extract/base/classes.dex */
+public interface a {
+    void onFailure(Throwable th);
+
+    void onSuccess(Object obj);
+}

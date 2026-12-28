@@ -1,0 +1,10 @@
+package Q;
+
+import android.net.ConnectivityManager;
+
+/* loaded from: /home/user/ff_latest_extract/base/classes.dex */
+public abstract class a {
+    public static boolean a(ConnectivityManager connectivityManager) {
+        return connectivityManager.isActiveNetworkMetered();
+    }
+}

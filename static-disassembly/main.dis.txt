@@ -1,0 +1,186 @@
+# pydisasm version 6.3.0
+# CPython Python bytecode 3.11 (3495)
+#   Disassembled from CPython Python 3.13.18 (main, Nov 24 2026, 07:51:56) [GCC 14.2.0]
+# Timestamp in code: 1797678621 (2026-12-19 11:10:21)
+# Source code size mod 2**32: 471 bytes
+# Method Name:       <module>
+# Filename:          main.py
+# Argument count:    0
+# Position-only argument count: 0
+# Keyword-only arguments: 0
+# Number of locals:  0
+# Stack size:        2
+# Flags:             0x00000000 (0x0)
+# First Line:        1
+# Constants:
+#    0: 0
+#    1: None
+#    2: <Code311 code object run_app at 0x7f8558844f30, file main.py>, line 6
+#    3: '__main__'
+# Names:
+#    0: asyncio
+#    1: os
+#    2: sys
+#    3: run_app
+#    4: __name__
+
+  0:           0 RESUME               0
+
+  1:           2 LOAD_CONST           (0)
+               4 LOAD_CONST           (None)
+               6 IMPORT_NAME          (asyncio)
+               8 STORE_NAME           (asyncio)
+
+  2:          10 LOAD_CONST           (0)
+              12 LOAD_CONST           (None)
+              14 IMPORT_NAME          (os)
+              16 STORE_NAME           (os)
+
+  3:          18 LOAD_CONST           (0)
+              20 LOAD_CONST           (None)
+              22 IMPORT_NAME          (sys)
+              24 STORE_NAME           (sys)
+
+  6:          26 LOAD_CONST           (<Code311 code object run_app at 0x7f8558844f30, file main.py>, line 6)
+              28 MAKE_FUNCTION        (No arguments)
+              30 STORE_NAME           (run_app)
+
+ 19:          32 LOAD_NAME            (__name__)
+              34 LOAD_CONST           ("__main__")
+              36 COMPARE_OP           (==)
+              42 POP_JUMP_FORWARD_IF_FALSE (to 68)
+
+ 20:          44 PUSH_NULL
+              46 LOAD_NAME            (run_app)
+              48 PRECALL              0
+              52 CALL                 0
+              62 POP_TOP
+              64 LOAD_CONST           (None)
+              66 RETURN_VALUE
+
+ 19:     >>   68 LOAD_CONST           (None)
+              70 RETURN_VALUE
+
+
+# Method Name:       run_app
+# Filename:          main.py
+# Argument count:    0
+# Position-only argument count: 0
+# Keyword-only arguments: 0
+# Number of locals:  3
+# Stack size:        5
+# Flags:             0x00000003 (NEWLOCALS | OPTIMIZED)
+# First Line:        6
+# Constants:
+#    0: None
+#    1: 'FTC_DATA_DIR'
+#    2: 'PORT'
+#    3: '20000'
+#    4: 0
+# Names:
+#    0: os
+#    1: environ
+#    2: get
+#    3: path
+#    4: dirname
+#    5: abspath
+#    6: __file__
+#    7: setdefault
+#    8: sys
+#    9: insert
+#   10: app
+#   11: asyncio
+#   12: run
+#   13: main
+# Varnames:
+#	data_dir, base_dir, ftc_app
+# Local variables:
+#    0: data_dir
+#    1: base_dir
+#    2: ftc_app
+
+  6:           0 RESUME               0
+
+  7:           2 LOAD_GLOBAL          (os)
+              14 LOAD_ATTR            (environ)
+              24 LOAD_METHOD          (get)
+              46 LOAD_CONST           ("FTC_DATA_DIR")
+              48 PRECALL              1
+              52 CALL                 1
+              62 JUMP_IF_TRUE_OR_POP  (to 192)
+              64 LOAD_GLOBAL          (os)
+              76 LOAD_ATTR            (path)
+              86 LOAD_METHOD          (dirname)
+             108 LOAD_GLOBAL          (os)
+             120 LOAD_ATTR            (path)
+             130 LOAD_METHOD          (abspath)
+             152 LOAD_GLOBAL          (__file__)
+             164 PRECALL              1
+             168 CALL                 1
+             178 PRECALL              1
+             182 CALL                 1
+         >>  192 STORE_FAST           (data_dir)
+
+  8:         194 LOAD_GLOBAL          (os)
+             206 LOAD_ATTR            (environ)
+             216 LOAD_METHOD          (setdefault)
+             238 LOAD_CONST           ("FTC_DATA_DIR")
+             240 LOAD_FAST            (data_dir)
+             242 PRECALL              2
+             246 CALL                 2
+             256 POP_TOP
+
+  9:         258 LOAD_GLOBAL          (os)
+             270 LOAD_ATTR            (environ)
+             280 LOAD_METHOD          (setdefault)
+             302 LOAD_CONST           ("PORT")
+             304 LOAD_CONST           ("20000")
+             306 PRECALL              2
+             310 CALL                 2
+             320 POP_TOP
+
+ 11:         322 LOAD_GLOBAL          (os)
+             334 LOAD_ATTR            (path)
+             344 LOAD_METHOD          (dirname)
+             366 LOAD_GLOBAL          (os)
+             378 LOAD_ATTR            (path)
+             388 LOAD_METHOD          (abspath)
+             410 LOAD_GLOBAL          (__file__)
+             422 PRECALL              1
+             426 CALL                 1
+             436 PRECALL              1
+             440 CALL                 1
+             450 STORE_FAST           (base_dir)
+
+ 12:         452 LOAD_FAST            (base_dir)
+             454 LOAD_GLOBAL          (sys)
+             466 LOAD_ATTR            (path)
+             476 CONTAINS_OP          (not in)
+             478 POP_JUMP_FORWARD_IF_FALSE (to 544)
+
+ 13:         480 LOAD_GLOBAL          (sys)
+             492 LOAD_ATTR            (path)
+             502 LOAD_METHOD          (insert)
+             524 LOAD_CONST           (0)
+             526 LOAD_FAST            (base_dir)
+             528 PRECALL              2
+             532 CALL                 2
+             542 POP_TOP
+
+ 15:     >>  544 LOAD_CONST           (0)
+             546 LOAD_CONST           (None)
+             548 IMPORT_NAME          (app)
+             550 STORE_FAST           (ftc_app)
+
+ 16:         552 LOAD_GLOBAL          (NULL + asyncio)
+             564 LOAD_ATTR            (run)
+             574 LOAD_FAST            (ftc_app)
+             576 LOAD_METHOD          (main)
+             598 PRECALL              0
+             602 CALL                 0
+             612 PRECALL              1
+             616 CALL                 1
+             626 POP_TOP
+             628 LOAD_CONST           (None)
+             630 RETURN_VALUE
+
