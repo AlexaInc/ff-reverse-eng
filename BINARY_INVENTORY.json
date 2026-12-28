@@ -1,0 +1,242 @@
+[
+  {
+    "path": "ff_apk/classes.dex",
+    "size": 12250528,
+    "sha256": "7854a0ad16125461f51c22f1c945ccb816218fa6bfc48e93ccf65aef0a2df53f",
+    "disposition": "hash_only_raw_binary_not_published"
+  },
+  {
+    "path": "ff_apk/classes2.dex",
+    "size": 566576,
+    "sha256": "3afe5651fdd4c92a25e17418e2b1ead72300577ea643762e3aa2f7a6b68273b7",
+    "disposition": "hash_only_raw_binary_not_published"
+  },
+  {
+    "path": "ff_apk/classes3.dex",
+    "size": 4447832,
+    "sha256": "9386d8a49b96f1f4e0579d477379c86b370cddfe3e19610a5fc00a18cdc51f52",
+    "disposition": "hash_only_raw_binary_not_published"
+  },
+  {
+    "path": "ff_apk/com.dts.freefireth.apk",
+    "size": 14431726,
+    "sha256": "8563c8a701973c753e2f19b8c310dfd2453ae6c6a167ef375c2e193ebd702e1f",
+    "disposition": "hash_only_raw_binary_not_published"
+  },
+  {
+    "path": "ff_latest_extract/base/AndroidManifest.xml",
+    "size": 65644,
+    "sha256": "d7d5161b24787805df0ded592dcfd5bc3336edb83a5d9156469d28e27f3770b4",
+    "disposition": "hash_only_raw_binary_not_published"
+  },
+  {
+    "path": "ff_latest_extract/base/classes.dex",
+    "size": 12250528,
+    "sha256": "7854a0ad16125461f51c22f1c945ccb816218fa6bfc48e93ccf65aef0a2df53f",
+    "disposition": "hash_only_raw_binary_not_published"
+  },
+  {
+    "path": "ff_latest_extract/base/classes2.dex",
+    "size": 566576,
+    "sha256": "3afe5651fdd4c92a25e17418e2b1ead72300577ea643762e3aa2f7a6b68273b7",
+    "disposition": "hash_only_raw_binary_not_published"
+  },
+  {
+    "path": "ff_latest_extract/base/classes3.dex",
+    "size": 4447832,
+    "sha256": "9386d8a49b96f1f4e0579d477379c86b370cddfe3e19610a5fc00a18cdc51f52",
+    "disposition": "hash_only_raw_binary_not_published"
+  },
+  {
+    "path": "ff_latest_extract/com.dts.freefireth.apk",
+    "size": 14431726,
+    "sha256": "8563c8a701973c753e2f19b8c310dfd2453ae6c6a167ef375c2e193ebd702e1f",
+    "disposition": "hash_only_raw_binary_not_published"
+  },
+  {
+    "path": "ff_latest_extract/config.arm64_v8a.apk",
+    "size": 84183575,
+    "sha256": "27c1b8069a5226fc9ca8eac95ff057635b6c75a33e5e2065344edd09270583ce",
+    "disposition": "hash_only_raw_binary_not_published"
+  },
+  {
+    "path": "ff_latest_extract/manifest.json",
+    "size": 4335,
+    "sha256": "8bdb8bd2fa779afbcaf68482fa499cfe8124f22394418f064d9a8153ad9eabef",
+    "disposition": "hash_only_raw_binary_not_published"
+  },
+  {
+    "path": "ff_ob56/dex_tmp/classes.dex",
+    "size": 12337244,
+    "sha256": "5cd5737cdb81c23b0f81ef7644ce7cc1a2b89f873786ce01fb0dd27ead31ff32",
+    "disposition": "hash_only_embedded_key_material_or_key_names"
+  },
+  {
+    "path": "ff_ob56/dex_tmp/classes2.dex",
+    "size": 566576,
+    "sha256": "3afe5651fdd4c92a25e17418e2b1ead72300577ea643762e3aa2f7a6b68273b7",
+    "disposition": "hash_only_raw_binary_not_published"
+  },
+  {
+    "path": "ff_ob56/dex_tmp/classes3.dex",
+    "size": 4676972,
+    "sha256": "7e2ecbf984fb92017fa9a3196dbf797cac2d12e2ea58b0285eb8b9b4c21a3762",
+    "disposition": "hash_only_embedded_key_material_or_key_names"
+  },
+  {
+    "path": "ff_ob56/dex_tmp/classes4.dex",
+    "size": 49092,
+    "sha256": "24d1b1610b01266db2f7eaa69e6453d0b37b3eebda86e93d4285a0bae2954d93",
+    "disposition": "hash_only_raw_binary_not_published"
+  },
+  {
+    "path": "ff_ob56/extract/AndroidManifest.xml",
+    "size": 64644,
+    "sha256": "cecbe2d70bc51892d7a88eb2df2c84e2927da8d94f3b43a6ca6a0845ed3ae679",
+    "disposition": "hash_only_raw_binary_not_published"
+  },
+  {
+    "path": "ff_ob56/extract/com.dts.freefireth.apk",
+    "size": 14787901,
+    "sha256": "9482513135dabe5e9a67a8441147975ea1ae207bcfc7d983a4f91899c677a5e0",
+    "disposition": "hash_only_raw_binary_not_published"
+  },
+  {
+    "path": "ff_ob56/full/asset_pack_install_time.apk",
+    "size": 340705119,
+    "sha256": "8696ac34aa9363ad8e588b26c1b2f2a9009f45a5007c3d32be49a0fe1a3ebb5f",
+    "disposition": "hash_only_over_github_file_limit"
+  },
+  {
+    "path": "ff_ob56/full/com.dts.freefireth.apk",
+    "size": 14787901,
+    "sha256": "9482513135dabe5e9a67a8441147975ea1ae207bcfc7d983a4f91899c677a5e0",
+    "disposition": "hash_only_raw_binary_not_published"
+  },
+  {
+    "path": "ff_ob56/full/config.arm64_v8a.apk",
+    "size": 84756996,
+    "sha256": "a7a978d5439f65a32ed7f3ef8e9fa08be6647e6716c686061a700fc264a7150c",
+    "disposition": "hash_only_raw_binary_not_published"
+  },
+  {
+    "path": "ff_ob56/full/icon.png",
+    "size": 513642,
+    "sha256": "751330a956bf453d1f25971f23dfcd4ddd3488171ebcdbe1307430e95dac8980",
+    "disposition": "hash_only_raw_binary_not_published"
+  },
+  {
+    "path": "ff_ob56/full/manifest.json",
+    "size": 4293,
+    "sha256": "a193ac88faae43f377b50d46a18a166abede3b003160f9d88da4d49b20067aaf",
+    "disposition": "hash_only_raw_binary_not_published"
+  },
+  {
+    "path": "ff_ob56/full/meta/assets/bin/Data/Managed/Metadata/global-metadata.dat",
+    "size": 45767356,
+    "sha256": "a7e0df475c8f0a589759bac55221127a7aeeab83f23a770960e47460a4170e6c",
+    "disposition": "hash_only_embedded_key_material_or_key_names"
+  },
+  {
+    "path": "ff_ob56/full/meta/gm_v24.dat",
+    "size": 45767356,
+    "sha256": "f4345e38db351199ecb116e315c20595549d7d7c059d97536246cd1f11c5efd4",
+    "disposition": "hash_only_embedded_key_material_or_key_names"
+  },
+  {
+    "path": "ff_ob56/full/unity_hdr/assets/bin/Data/globalgamemanagers",
+    "size": 39998516,
+    "sha256": "8463df13cb9c9b150a635e9afd5aa0363755a3d5983af30794c75937f4325b3d",
+    "disposition": "hash_only_raw_binary_not_published"
+  },
+  {
+    "path": "ff_ob56/manifest.json",
+    "size": 4293,
+    "sha256": "a193ac88faae43f377b50d46a18a166abede3b003160f9d88da4d49b20067aaf",
+    "disposition": "hash_only_raw_binary_not_published"
+  },
+  {
+    "path": "ff_ob56/ob56_1.135.1.xapk",
+    "size": 440768613,
+    "sha256": "c35009f1bb72e4f128d79bae41e09dd70f072642799a62610b0e04243a4cc90b",
+    "disposition": "hash_only_over_github_file_limit"
+  },
+  {
+    "path": "ff_ob56/split_tmp/asset_pack_install_time.apk",
+    "size": 340705119,
+    "sha256": "8696ac34aa9363ad8e588b26c1b2f2a9009f45a5007c3d32be49a0fe1a3ebb5f",
+    "disposition": "hash_only_over_github_file_limit"
+  },
+  {
+    "path": "ff_ob56/split_tmp/config.arm64_v8a.apk",
+    "size": 84756996,
+    "sha256": "a7a978d5439f65a32ed7f3ef8e9fa08be6647e6716c686061a700fc264a7150c",
+    "disposition": "hash_only_raw_binary_not_published"
+  },
+  {
+    "path": "ff_ob56/split_tmp/lib/arm64-v8a/libil2cpp.so",
+    "size": 181263608,
+    "sha256": "53aea63448c2e7b35a7bbcf6987254e5179c592ccb02c323f713bc69007c63a7",
+    "disposition": "hash_only_over_github_file_limit"
+  },
+  {
+    "path": "ff_xapk_extract/asset_pack_install_time.apk",
+    "size": 309544561,
+    "sha256": "a2c6989914498e63ccdb41491a0daa48090ff460f9f6d723bb7e2d7aa37a0ab1",
+    "disposition": "hash_only_over_github_file_limit"
+  },
+  {
+    "path": "ff_xapk_extract/assets/bin/Data/Managed/Metadata/global-metadata.dat",
+    "size": 56970552,
+    "sha256": "b5c17097aff9a98563d16a6ad6fe81f09879264b1bc5c4643f40f8d7d129422f",
+    "disposition": "hash_only_raw_binary_not_published"
+  },
+  {
+    "path": "ff_xapk_extract/com.dts.freefireth.apk",
+    "size": 14431726,
+    "sha256": "8563c8a701973c753e2f19b8c310dfd2453ae6c6a167ef375c2e193ebd702e1f",
+    "disposition": "hash_only_raw_binary_not_published"
+  },
+  {
+    "path": "ff_xapk_extract/config.arm64_v8a.apk",
+    "size": 84183575,
+    "sha256": "27c1b8069a5226fc9ca8eac95ff057635b6c75a33e5e2065344edd09270583ce",
+    "disposition": "hash_only_raw_binary_not_published"
+  },
+  {
+    "path": "ff_xapk_extract/lib/arm64-v8a/libFFWebRequest.so",
+    "size": 2742072,
+    "sha256": "8ab7f75d342a5ce83b14f3691b1ca7b0d04af83b601632452d2ac8536fd551a4",
+    "disposition": "hash_only_raw_binary_not_published"
+  },
+  {
+    "path": "ff_xapk_extract/lib/arm64-v8a/libil2cpp.so",
+    "size": 184044016,
+    "sha256": "bf70daa86a1c0224b6e0191918a7912829615858f31eb2c4fd644d020effbdff",
+    "disposition": "hash_only_over_github_file_limit"
+  },
+  {
+    "path": "ff_xapk_extract/manifest.json",
+    "size": 4335,
+    "sha256": "8bdb8bd2fa779afbcaf68482fa499cfe8124f22394418f064d9a8153ad9eabef",
+    "disposition": "hash_only_raw_binary_not_published"
+  },
+  {
+    "path": "il2cppdumper/global-metadata.dat",
+    "size": 56970552,
+    "sha256": "b5c17097aff9a98563d16a6ad6fe81f09879264b1bc5c4643f40f8d7d129422f",
+    "disposition": "hash_only_embedded_key_material_or_key_names"
+  },
+  {
+    "path": "il2cppdumper/libil2cpp.so",
+    "size": 184044016,
+    "sha256": "bf70daa86a1c0224b6e0191918a7912829615858f31eb2c4fd644d020effbdff",
+    "disposition": "hash_only_over_github_file_limit"
+  },
+  {
+    "path": "libil2cpp.so.c",
+    "size": 391001054,
+    "sha256": "e9139b272b24dae566f0b4a959d6adbe8d1b8b3b45e499f1ed4890ca5d9acff7",
+    "disposition": "hash_only_over_github_file_limit"
+  }
+]
