@@ -1,0 +1,38 @@
+=== OB56 crypto validation ===
+XorHead(0x11223344,0x5566,0x7788) = 0x7788556611223344
+XorStream(input=00..0f, seed=0) = 7a492399e6b6850a6f94f4fa7541ca5b
+checked 190 native cases; failures=0
+seed=0x0 n=0 native/model=
+seed=0x0 n=1 native/model=7a
+seed=0x0 n=8 native/model=7a492399e6b6850a
+seed=0x0 n=9 native/model=7a492399e6b6850a6f
+seed=0x1 n=16 native/model=1ddc6e8a4fcbe240156c73eba4abc1a4
+seed=0x123456789abcdef n=65 native/model=8c71b42f4387927bd62115b49e5b7edad014f2b62f0ba19ffed2daeb9497434149f41b481a4ae39ca6f1279126771ac29d727c3cf223661c6b585dbb4e1fe3aa52
+checked 40 native ECB cases; failures=0
+native decrypt 599f2ce520fa3d5b model 599f2ce520fa3d5b
+checked 40 native TeaEncryptECB cases; failures=0
+checked 76 native SipHash cases; failures=0
+SipHash24 native=0xacd2c40b8502cad8 model=0xacd2c40b8502cad8
+SipHash13 native=0xf17997ec4b4a6065 model=0xf17997ec4b4a6065
+checked 39 native XorTag cases; failures=0
+checked 20 native LoadXorKey/XorSeed cases; failures=0
+label heads ['0x158454e43', '0x258454e43', '0x1584d4143', '0x2584d4143']
+checked 15 native XOR encrypt/decrypt/tamper cases; failures=0
+checked 6 native TEA wrapper round trips; failures=0; copy_calls=28
+last encrypted length 72 last decrypted length 64
+GCommon.NetworkCryptologyUtil
+  TestKey: no field-default record
+  SALT_LEN: no field-default record
+  ZERO_LEN: no field-default record
+  DELTA: no field-default record
+  ROUNDS: no field-default record
+  LOG_ROUNDS: no field-default record
+  XOR_NONCE_LEN: 0x4 (4) typeIndex=38947 dataIndex=228787 recordOffset=680832 compressed-I4[1]
+  XOR_TAG_LEN: 0x4 (4) typeIndex=38947 dataIndex=228788 recordOffset=680844 compressed-I4[1]
+  XOR_OVERHEAD: 0x8 (8) typeIndex=38947 dataIndex=228789 recordOffset=680856 compressed-I4[1]
+  XOR_NONCE_S2C_BIT: 0x80000000 (2147483648) typeIndex=71522 dataIndex=228790 recordOffset=680868 compressed-U4[5]
+  XOR_STATE_FALLBACK: 0x9e3779b97f4a7c15 (11400714819323198485) typeIndex=71546 dataIndex=228795 recordOffset=680880 raw-U8[8]
+  XOR_STREAM_MUL: 0x2545f4914f6cdd1d (2685821657736338717) typeIndex=71546 dataIndex=228803 recordOffset=680892 raw-U8[8]
+  XOR_ENC_LABEL: 0x58454e43 (1480937027) typeIndex=71546 dataIndex=228811 recordOffset=680904 raw-U8[8]
+  XOR_MAC_LABEL: 0x584d4143 (1481457987) typeIndex=71546 dataIndex=228819 recordOffset=680916 raw-U8[8]
+=== ALL TESTS PASSED ===
